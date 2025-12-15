@@ -3,5 +3,5 @@
 # Lab Setup
 -   in terminal:    `python -m venv .venv`
 -   to start env:   `source .venv/bin/activate`
+-   to install dependencies: `pip install`
 -   to stop env:    `deactivate`
--   to create/update requirements.txt `    pip freeze > requirements.txt`
